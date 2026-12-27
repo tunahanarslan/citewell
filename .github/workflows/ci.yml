@@ -1,0 +1,49 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+      - uses: actions/cache@v6
+        with:
+          path: .cache/models
+          key: model-${{ hashFiles('src/citewell/embed.py') }}
+      - run: uv sync --frozen
+      - run: uv run ruff check .
+      - run: uv run ruff format --check .
+      - run: uv run citewell download-model
+      # Includes the tests against PostgreSQL in a container: the runner has Docker.
+      - run: uv run pytest
+
+  compose:
+    name: compose and evaluation
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - run: docker compose up -d --build --wait
+      - name: Ask one question over HTTP
+        run: |
+          curl -fsS -G http://127.0.0.1:8095/api/ask --data-urlencode "q=How long may the Daily Scrum take?" \
+            | tee /dev/stderr | grep -q "15-minute event"
+      # The held-out questions. The limit is a little below the measured value, to catch a broken search.
+      - run: docker compose run --rm app eval --split test --min-recall 0.7 | tee -a "$GITHUB_STEP_SUMMARY"
+        shell: bash
+      - if: failure()
+        run: docker compose logs

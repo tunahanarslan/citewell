@@ -1,0 +1,43 @@
+services:
+  db:
+    image: pgvector/pgvector:1.0.0-pg18-trixie
+    environment:
+      POSTGRES_USER: citewell
+      POSTGRES_PASSWORD: citewell # demo only: the port below is open to this computer, not to the network
+      POSTGRES_DB: citewell
+    ports: ["127.0.0.1:54395:5432"]
+    volumes: ["db:/var/lib/postgresql"]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "citewell", "-d", "citewell"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+    mem_limit: 512m
+
+  # Reads data/documents into the database and exits. Documents that did not change are skipped.
+  ingest:
+    image: citewell
+    build: .
+    command: ["ingest"]
+    environment: &environment
+      CITEWELL_DATABASE_URL: postgresql://citewell:citewell@db:5432/citewell
+    depends_on:
+      db: { condition: service_healthy }
+    mem_limit: 1g
+
+  app:
+    image: citewell
+    build: .
+    environment: *environment
+    ports: ["127.0.0.1:8095:8095"]
+    depends_on:
+      ingest: { condition: service_completed_successfully }
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://127.0.0.1:8095/healthz')"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    mem_limit: 1g
+
+volumes:
+  db:
