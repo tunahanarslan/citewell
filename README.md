@@ -103,7 +103,7 @@ that answers a question but was not listed counts as wrong.
   the documents do not answer it.
 - The word check gets weaker as the collection grows, because more words occur somewhere. A typing mistake also leads
   to a refusal, but the message names the word.
-- English only. Scanned PDFs without a text layer are rejected.
+- English only. A scanned PDF without a text layer stops the ingest with an error that names the file.
 
 ## Use it from an AI assistant (MCP)
 
@@ -135,7 +135,7 @@ uv run citewell serve
 uv run pytest
 ```
 
-There are 54 tests. 22 need nothing but Python: `uv run pytest -m "not integration"`. The other 32 start a throwaway
+There are 55 tests. 23 need nothing but Python: `uv run pytest -m "not integration"`. The other 32 start a throwaway
 PostgreSQL with pgvector through Testcontainers and cover ingest, search, refusals, the web page and the MCP sessions.
 CI runs all of them, then starts the compose setup and repeats the evaluation above.
 

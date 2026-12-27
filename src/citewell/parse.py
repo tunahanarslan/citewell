@@ -128,7 +128,7 @@ def parse_pdf(path: Path) -> list[Block]:
     for lines in pages:
         for text, size in lines:
             sizes[size] += len(text)
-    if not sizes:
+    if not sizes.total():  # pages without text still give empty lines
         raise ValueError(f"no text layer in {path.name} (a scanned PDF needs OCR first)")
     body = sizes.most_common(1)[0][0]
     levels = {

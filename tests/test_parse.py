@@ -1,6 +1,7 @@
 from pathlib import Path
 
 import pytest
+from pypdf import PdfWriter
 
 from citewell.parse import Block, parse_file, parse_html, parse_markdown
 
@@ -54,6 +55,15 @@ def test_pdf_has_page_numbers_and_headings_from_font_sizes():
     assert daily.page == 10
     assert daily.headings[-2:] == ("Scrum Events", "Daily Scrum")
     assert not any("......" in block.text for block in blocks), "the table of contents is not content"
+
+
+def test_a_scanned_pdf_without_text_is_refused(tmp_path):
+    scan = tmp_path / "scan.pdf"
+    writer = PdfWriter()
+    writer.add_blank_page(width=300, height=300)
+    writer.write(scan)
+    with pytest.raises(ValueError, match="no text layer"):
+        parse_file(scan)
 
 
 def test_unknown_file_types_are_refused():

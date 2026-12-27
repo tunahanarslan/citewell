@@ -2,6 +2,7 @@
 # A search result counts as correct when the passage contains one of the quotes.
 # An empty list means that the documents do not answer the question and the right reaction is to refuse.
 # near = true marks the harder ones of these: the topic and the words do occur in the documents.
+# One development question breaks this rule: "fastest" is not in the documents.
 #
 # split = "dev":  used while building, for example to choose the refusal limits.
 # split = "test": held out. Only the final numbers come from here.
