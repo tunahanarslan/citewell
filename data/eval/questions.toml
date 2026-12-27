@@ -1,0 +1,499 @@
+# Questions for the evaluation. Each one lists quotes from the passages that answer it, word for word.
+# A search result counts as correct when the passage contains one of the quotes.
+# An empty list means that the documents do not answer the question and the right reaction is to refuse.
+# near = true marks the harder ones of these: the topic and the words do occur in the documents.
+#
+# split = "dev":  used while building, for example to choose the refusal limits.
+# split = "test": held out. Only the final numbers come from here.
+
+[[question]]
+split = "dev"
+text = "How can I tell whether my settings are properly kept out of the source code?"
+evidence = ["could be made open source at any moment"]
+
+[[question]]
+split = "dev"
+text = "Is it fine to keep a shopping cart in the memory of the web server between requests?"
+evidence = ["Sticky sessions are a violation of twelve-factor", "never assumes that anything cached in memory"]
+
+[[question]]
+split = "dev"
+text = "Can we develop on SQLite and run PostgreSQL in production?"
+evidence = ["resists the urge to use different backing services"]
+
+[[question]]
+split = "dev"
+text = "Two of our apps contain the same code. How should we share it?"
+evidence = ["factor out the shared code into libraries"]
+
+[[question]]
+split = "dev"
+text = "Should my process fork into the background by itself?"
+evidence = ["should never daemonize"]
+
+[[question]]
+split = "dev"
+text = "How long may the Daily Scrum take?"
+evidence = ["15-minute event"]
+
+[[question]]
+split = "dev"
+text = "Who is allowed to stop a Sprint early?"
+evidence = ["Only the Product Owner has the authority to cancel the Sprint"]
+
+[[question]]
+split = "dev"
+text = "What happens to work that is not finished to the agreed quality when the Sprint ends?"
+evidence = ["it cannot be released or even presented at the Sprint Review"]
+
+[[question]]
+split = "dev"
+text = "How wide may a line of Python code be?"
+evidence = ["Limit all lines to a maximum of 79 characters"]
+
+[[question]]
+split = "dev"
+text = "How should a class be named in Python?"
+evidence = ["Class names should normally use the CapWords convention"]
+
+[[question]]
+split = "dev"
+text = "Which quote characters go around a docstring?"
+evidence = ['always use """triple double quotes"""']
+
+[[question]]
+split = "dev"
+text = "What does the ~= operator mean in a version requirement?"
+evidence = ["A compatible release clause consists of"]
+
+[[question]]
+split = "dev"
+text = "Are alpha and beta versions installed by default?"
+evidence = ["implicitly excluded from all version specifiers"]
+
+[[question]]
+split = "dev"
+text = "What file tells pip that the system Python belongs to the operating system?"
+evidence = ["creating a marker file named EXTERNALLY-MANAGED", "Is there an EXTERNALLY-MANAGED file"]
+
+[[question]]
+split = "dev"
+text = "Which number do I raise when I add a feature without breaking anything?"
+evidence = ["MINOR version when you add functionality", "Minor version Y (x.Y.z"]
+
+[[question]]
+split = "dev"
+text = "May I change the files of a version that is already published?"
+evidence = ["the contents of that version MUST NOT be modified"]
+
+[[question]]
+split = "dev"
+text = "What are the lowest acceptable Argon2id settings?"
+evidence = ["minimum configuration of 19 MiB", "m=19456"]
+
+[[question]]
+split = "dev"
+text = "Is there a limit on password length with bcrypt?"
+evidence = ["a password limit of 72 bytes", "maximum input length of 72 bytes"]
+
+[[question]]
+split = "dev"
+text = "How do I handle a table name that comes from the user in a query?"
+evidence = ["for structural parts that cannot be parameterized", "Parameter markers represent data values, not table names"]
+
+[[question]]
+split = "dev"
+text = "Which status code should an API send when a client makes too many requests?"
+evidence = ["429 Too Many Requests", "429 | Too Many Requests"]
+
+[[question]]
+split = "dev"
+text = "What data must never end up in a log file?"
+evidence = ["The following should usually not be recorded directly in the logs"]
+
+[[question]]
+split = "dev"
+text = "How random does a session identifier have to be?"
+evidence = ["Session identifiers must have at least 64 bits of entropy", "contain at least 64 bits of entropy"]
+
+[[question]]
+split = "dev"
+text = "Is it dangerous to mount the Docker socket into a container?"
+evidence = ["equivalent to giving unrestricted root access to your host", "Do not expose /var/run/docker.sock"]
+
+[[question]]
+split = "dev"
+text = "How often should credentials be replaced?"
+evidence = ["Regularly rotate machine credentials"]
+
+[[question]]
+split = "dev"
+text = "How many story points should a team plan for one Sprint?"
+evidence = []
+
+[[question]]
+split = "dev"
+text = "How do I write a liveness probe for Kubernetes?"
+evidence = []
+
+[[question]]
+split = "dev"
+text = "How does Kafka keep messages in order inside a partition?"
+evidence = []
+
+[[question]]
+split = "dev"
+text = "What does a Scrum Master earn per year?"
+evidence = []
+
+[[question]]
+split = "dev"
+text = "How do I annotate a generic class with TypeVar?"
+evidence = []
+
+[[question]]
+split = "dev"
+text = "What is the capital of France?"
+evidence = []
+
+[[question]]
+split = "dev"
+text = "How do I undo my last commit in git?"
+evidence = []
+
+[[question]]
+split = "dev"
+text = "Which index type should I use for a JSONB column in PostgreSQL?"
+evidence = []
+
+[[question]]
+split = "test"
+text = "Where should a web app write its log output?"
+evidence = ["writes its event stream, unbuffered, to stdout"]
+
+[[question]]
+split = "test"
+text = "What should a background worker do with its job when it is told to shut down?"
+evidence = ["returning the current job to the work queue"]
+
+[[question]]
+split = "test"
+text = "May I fix a bug by editing the code directly on the live server?"
+evidence = ["impossible to make changes to the code at runtime"]
+
+[[question]]
+split = "test"
+text = "Does the app need a separate web server such as Tomcat to be put around it?"
+evidence = ["does not rely on runtime injection of a webserver"]
+
+[[question]]
+split = "test"
+text = "How should a one-off database migration be run?"
+evidence = ["Admin processes are executed against a release", "a database migration should be run with"]
+
+[[question]]
+split = "test"
+text = "Can I count on curl being present on the machine where the app runs?"
+evidence = ["no guarantee that they will exist on all systems", "shelling out to ImageMagick or curl", "should be vendored into the app"]
+
+[[question]]
+split = "test"
+text = "Is a database on my own server treated differently from a hosted one?"
+evidence = ["local and third"]
+
+[[question]]
+split = "test"
+text = "Can a release be changed after it was made?"
+evidence = ["Any change must create a new release", "cannot be mutated once it is created"]
+
+[[question]]
+split = "test"
+text = "How do I handle more traffic according to the process model?"
+evidence = ["share-nothing, horizontally partitionable nature"]
+
+[[question]]
+split = "test"
+text = "How much time is allowed for Sprint Planning?"
+evidence = ["maximum of eight hours"]
+
+[[question]]
+split = "test"
+text = "How many people should be in a Scrum Team?"
+evidence = ["10 or fewer people"]
+
+[[question]]
+split = "test"
+text = "Can the Product Owner role be shared by a group?"
+evidence = ["one person, not a committee"]
+
+[[question]]
+split = "test"
+text = "What is the longest a Sprint can last?"
+evidence = ["one month or less"]
+
+[[question]]
+split = "test"
+text = "How long should the Sprint Retrospective be at most?"
+evidence = ["maximum of three hours"]
+
+[[question]]
+split = "test"
+text = "Who decides how the Developers turn backlog items into finished work?"
+evidence = ["No one else tells them how to turn Product Backlog items into Increments", "at the sole discretion of the Developers"]
+
+[[question]]
+split = "test"
+text = "What are the five values of Scrum?"
+evidence = ["Commitment, Focus, Openness, Respect, and Courage"]
+
+[[question]]
+split = "test"
+text = "Should Python code be indented with tabs or spaces?"
+evidence = ["Spaces are the preferred indentation method"]
+
+[[question]]
+split = "test"
+text = "How do I check whether a variable is None?"
+evidence = ["Comparisons to singletons like None"]
+
+[[question]]
+split = "test"
+text = "What is wrong with an except clause that names no exception?"
+evidence = ["A bare except: clause will catch"]
+
+[[question]]
+split = "test"
+text = "In what order should imports be grouped?"
+evidence = ["Standard library imports."]
+
+[[question]]
+split = "test"
+text = "How many empty lines go between two functions at the top of a file?"
+evidence = ["two blank lines"]
+
+[[question]]
+split = "test"
+text = 'Should a one-line docstring say "Return the path" or "Returns the path"?'
+evidence = ["effect as a command"]
+
+[[question]]
+split = "test"
+text = "What should the docstring of a class contain?"
+evidence = ["summarize its behavior and list the public methods"]
+
+[[question]]
+split = "test"
+text = "What is the version epoch for?"
+evidence = ["If no explicit epoch is given", "by specifying an explicit epoch"]
+
+[[question]]
+split = "test"
+text = "Should I upload a build with a local version label such as 1.0+ubuntu1 to the public index?"
+evidence = ["SHOULD NOT be used when publishing upstream projects"]
+
+[[question]]
+split = "test"
+text = "Should I use a post release to ship a bug fix?"
+evidence = ["to publish maintenance releases containing actual bug fixes is strongly discouraged"]
+
+[[question]]
+split = "test"
+text = "Does the marker that blocks pip also apply inside a virtual environment?"
+evidence = ["Is it running outside of a virtual environment?", "non-virtual-environment package installations"]
+
+[[question]]
+split = "test"
+text = "Should a container image for one application keep the marker that blocks global installs?"
+evidence = ["builders of base container images may want", "single-application container images that aren't updated", "official images for single-application containers"]
+
+[[question]]
+split = "test"
+text = "What does it mean when the major version is 0?"
+evidence = ["is for initial development"]
+
+[[question]]
+split = "test"
+text = "I broke compatibility in a minor release by accident. What now?"
+evidence = ["release a new patch version that corrects the problem"]
+
+[[question]]
+split = "test"
+text = "Does the part after the plus sign matter when comparing two versions?"
+evidence = ["Build metadata MUST be ignored"]
+
+[[question]]
+split = "test"
+text = "How do I announce that a public function will be removed later?"
+evidence = ["When you deprecate part of your public API"]
+
+[[question]]
+split = "test"
+text = "Should passwords be encrypted or hashed?"
+evidence = ["Passwords should be securely hashed", "Passwords should never be stored in plain text"]
+
+[[question]]
+split = "test"
+text = "What is a pepper and where should it be kept?"
+evidence = ["the pepper should not be public", "Peppering is a class of strategies"]
+
+[[question]]
+split = "test"
+text = "What is the best defence against SQL injection?"
+evidence = ["recommended safe implementation would use parameterized queries", "The preferred patterns are"]
+
+[[question]]
+split = "test"
+text = "What rights should the database account of an application have?"
+evidence = ["minimize the privileges assigned to every database account", "minimizing the privileges granted to your application"]
+
+[[question]]
+split = "test"
+text = "When should the session ID be replaced with a new one?"
+evidence = ["must be renewed or regenerated by the web application after any privilege level change"]
+
+[[question]]
+split = "test"
+text = "Which cookie attribute stops JavaScript from reading the session cookie?"
+evidence = ["The HttpOnly cookie attribute instructs web browsers"]
+
+[[question]]
+split = "test"
+text = "How do I stop a process in a container from gaining more privileges?"
+evidence = ["no-new-privileges"]
+
+[[question]]
+split = "test"
+text = "How can log entries be protected against forged lines sent by an attacker?"
+evidence = ["apply defenses such as"]
+
+[[question]]
+split = "test"
+text = "What velocity is normal for a new team?"
+evidence = []
+
+[[question]]
+split = "test"
+text = "How many items may be in progress on a Kanban board?"
+evidence = []
+
+[[question]]
+split = "test"
+text = "How do I centre an element with CSS grid?"
+evidence = []
+
+[[question]]
+split = "test"
+text = "Which React hook runs after a component is drawn?"
+evidence = []
+
+[[question]]
+split = "test"
+text = "What is the difference between a mutex and a semaphore?"
+evidence = []
+
+[[question]]
+split = "test"
+text = "How should pytest fixtures be shared between test files?"
+evidence = []
+
+[[question]]
+split = "test"
+text = "How large should the chunks be when I build a vector index?"
+evidence = []
+
+[[question]]
+split = "test"
+text = "How do I set up a blue-green deployment with a load balancer?"
+evidence = []
+
+[[question]]
+split = "test"
+text = "What notice period applies when an employee resigns?"
+evidence = []
+
+[[question]]
+split = "test"
+text = "How does the Java garbage collector decide what to free?"
+evidence = []
+
+[[question]]
+split = "test"
+text = "Who won the football World Cup in 2022?"
+evidence = []
+
+[[question]]
+split = "test"
+text = "What is the maximum size of a message in RabbitMQ?"
+evidence = []
+
+[[question]]
+split = "dev"
+text = "What is the maximum number of lines a function should have?"
+evidence = []
+near = true
+
+[[question]]
+split = "dev"
+text = "Which database is the fastest for a web application?"
+evidence = []
+near = true
+
+[[question]]
+split = "dev"
+text = "How many Developers must review a change before it is released?"
+evidence = []
+near = true
+
+[[question]]
+split = "dev"
+text = "How much memory should I give to a container?"
+evidence = []
+near = true
+
+[[question]]
+split = "test"
+text = "Which programming language should I choose for a new web service?"
+evidence = []
+near = true
+
+[[question]]
+split = "test"
+text = "How many parameters may a Python function have?"
+evidence = []
+near = true
+
+[[question]]
+split = "test"
+text = "How should I name a branch in the code repository?"
+evidence = []
+near = true
+
+[[question]]
+split = "test"
+text = "How do I test a function that sends an email?"
+evidence = []
+near = true
+
+[[question]]
+split = "test"
+text = "Which Python version should I use for a new project?"
+evidence = []
+near = true
+
+[[question]]
+split = "test"
+text = "How many errors are acceptable in a release?"
+evidence = []
+near = true
+
+[[question]]
+split = "test"
+text = "How much time should Developers spend on code review each day?"
+evidence = []
+near = true
+
+[[question]]
+split = "test"
+text = "How many users can one web process serve?"
+evidence = []
+near = true
