@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# The documents are exact copies with a checksum. Git must not change their line endings.
+data/documents/** -text

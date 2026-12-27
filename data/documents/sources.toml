@@ -1,0 +1,210 @@
+# Where each document comes from and under which licence it is shared.
+# The files are unchanged copies, downloaded on 2026-12-27. A test compares them with the sha256 below.
+
+[[document]]
+file = "twelve-factor/intro.md"
+title = "The Twelve-Factor App: Introduction"
+url = "https://12factor.net/"
+copied_from = "https://github.com/twelve-factor/twelve-factor/blob/3ad5a5f36312cc8ad876abae1bd691acd790d4d1/content/intro.md"
+licence = "CC BY 4.0"
+sha256 = "21a1fc883d6fa0a6bfb577d63047294bb7cfe64921824d233c9dbdf2416713e3"
+
+[[document]]
+file = "twelve-factor/codebase.md"
+title = "The Twelve-Factor App: I. Codebase"
+url = "https://12factor.net/codebase"
+copied_from = "https://github.com/twelve-factor/twelve-factor/blob/3ad5a5f36312cc8ad876abae1bd691acd790d4d1/content/codebase.md"
+licence = "CC BY 4.0"
+sha256 = "924287a6401a01a91a6b4c34cde47d3548411d35c18f6910e9940b80b9c7c5d4"
+
+[[document]]
+file = "twelve-factor/dependencies.md"
+title = "The Twelve-Factor App: II. Dependencies"
+url = "https://12factor.net/dependencies"
+copied_from = "https://github.com/twelve-factor/twelve-factor/blob/3ad5a5f36312cc8ad876abae1bd691acd790d4d1/content/dependencies.md"
+licence = "CC BY 4.0"
+sha256 = "194c4b0423c4fb56fd6e682c26be9672fc373e04887aa2e7e74efeb7a6331acd"
+
+[[document]]
+file = "twelve-factor/config.md"
+title = "The Twelve-Factor App: III. Config"
+url = "https://12factor.net/config"
+copied_from = "https://github.com/twelve-factor/twelve-factor/blob/3ad5a5f36312cc8ad876abae1bd691acd790d4d1/content/config.md"
+licence = "CC BY 4.0"
+sha256 = "791b24b92ff85c3777c9748e232ce8f1820bb17dd510b19cb5ea7c5f9d34d596"
+
+[[document]]
+file = "twelve-factor/backing-services.md"
+title = "The Twelve-Factor App: IV. Backing services"
+url = "https://12factor.net/backing-services"
+copied_from = "https://github.com/twelve-factor/twelve-factor/blob/3ad5a5f36312cc8ad876abae1bd691acd790d4d1/content/backing-services.md"
+licence = "CC BY 4.0"
+sha256 = "837a29b2d8fa9e5eac6e649e26e71e3ba4e2fb1284577a4d0f6619b7a7db37d7"
+
+[[document]]
+file = "twelve-factor/build-release-run.md"
+title = "The Twelve-Factor App: V. Build, release, run"
+url = "https://12factor.net/build-release-run"
+copied_from = "https://github.com/twelve-factor/twelve-factor/blob/3ad5a5f36312cc8ad876abae1bd691acd790d4d1/content/build-release-run.md"
+licence = "CC BY 4.0"
+sha256 = "d53852c1dd8a8fb39ea75529cacf1fcb3df3ae0ccfe480f8ea12b7fbc29b5b9f"
+
+[[document]]
+file = "twelve-factor/processes.md"
+title = "The Twelve-Factor App: VI. Processes"
+url = "https://12factor.net/processes"
+copied_from = "https://github.com/twelve-factor/twelve-factor/blob/3ad5a5f36312cc8ad876abae1bd691acd790d4d1/content/processes.md"
+licence = "CC BY 4.0"
+sha256 = "e5b1b9d4b089ad4aa760037d4b753e981ddea518375e972875efdf8e85248deb"
+
+[[document]]
+file = "twelve-factor/port-binding.md"
+title = "The Twelve-Factor App: VII. Port binding"
+url = "https://12factor.net/port-binding"
+copied_from = "https://github.com/twelve-factor/twelve-factor/blob/3ad5a5f36312cc8ad876abae1bd691acd790d4d1/content/port-binding.md"
+licence = "CC BY 4.0"
+sha256 = "59dfda7f3d3109e9d6905053e596d50c3b9d7ed1185521909518b7e0982f915c"
+
+[[document]]
+file = "twelve-factor/concurrency.md"
+title = "The Twelve-Factor App: VIII. Concurrency"
+url = "https://12factor.net/concurrency"
+copied_from = "https://github.com/twelve-factor/twelve-factor/blob/3ad5a5f36312cc8ad876abae1bd691acd790d4d1/content/concurrency.md"
+licence = "CC BY 4.0"
+sha256 = "18e37f67290cc59c4894fef77e6eb87562589ed1e13375d9b63d6601d7a94891"
+
+[[document]]
+file = "twelve-factor/disposability.md"
+title = "The Twelve-Factor App: IX. Disposability"
+url = "https://12factor.net/disposability"
+copied_from = "https://github.com/twelve-factor/twelve-factor/blob/3ad5a5f36312cc8ad876abae1bd691acd790d4d1/content/disposability.md"
+licence = "CC BY 4.0"
+sha256 = "d014a8d10cfd3410ab5123f1d4c84f65d764bbfb94b07b39be8f541cb63e81e4"
+
+[[document]]
+file = "twelve-factor/dev-prod-parity.md"
+title = "The Twelve-Factor App: X. Dev/prod parity"
+url = "https://12factor.net/dev-prod-parity"
+copied_from = "https://github.com/twelve-factor/twelve-factor/blob/3ad5a5f36312cc8ad876abae1bd691acd790d4d1/content/dev-prod-parity.md"
+licence = "CC BY 4.0"
+sha256 = "d670ac577fcf26d5c122bf4bbf1de5d2f3916598fef3ce95e5a880692e0b689f"
+
+[[document]]
+file = "twelve-factor/logs.md"
+title = "The Twelve-Factor App: XI. Logs"
+url = "https://12factor.net/logs"
+copied_from = "https://github.com/twelve-factor/twelve-factor/blob/3ad5a5f36312cc8ad876abae1bd691acd790d4d1/content/logs.md"
+licence = "CC BY 4.0"
+sha256 = "d7e936c52037eefcd458091798fb67681db3da998ee2d524387826ae89aa5663"
+
+[[document]]
+file = "twelve-factor/admin-processes.md"
+title = "The Twelve-Factor App: XII. Admin processes"
+url = "https://12factor.net/admin-processes"
+copied_from = "https://github.com/twelve-factor/twelve-factor/blob/3ad5a5f36312cc8ad876abae1bd691acd790d4d1/content/admin-processes.md"
+licence = "CC BY 4.0"
+sha256 = "577795e267457c2c860b0b0114bc5d699f98f5f6863d84542c9f449f52fdc925"
+
+[[document]]
+file = "owasp/Docker_Security_Cheat_Sheet.md"
+title = "OWASP Cheat Sheet: Docker Security"
+url = "https://cheatsheetseries.owasp.org/cheatsheets/Docker_Security_Cheat_Sheet.html"
+copied_from = "https://github.com/OWASP/CheatSheetSeries/blob/05bcb397a84bc97238ed43cd5b99969f09721fb8/cheatsheets/Docker_Security_Cheat_Sheet.md"
+licence = "CC BY-SA 4.0"
+sha256 = "49af19390e5c3d8b2c6c0e5902e310850b1e4934a78fa627b58452d8baa99331"
+
+[[document]]
+file = "owasp/Logging_Cheat_Sheet.md"
+title = "OWASP Cheat Sheet: Logging"
+url = "https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html"
+copied_from = "https://github.com/OWASP/CheatSheetSeries/blob/05bcb397a84bc97238ed43cd5b99969f09721fb8/cheatsheets/Logging_Cheat_Sheet.md"
+licence = "CC BY-SA 4.0"
+sha256 = "7d7624e56d5d53e92360916e0791291e7c74c7da19d03942c7b177fd164d72f7"
+
+[[document]]
+file = "owasp/Password_Storage_Cheat_Sheet.md"
+title = "OWASP Cheat Sheet: Password Storage"
+url = "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html"
+copied_from = "https://github.com/OWASP/CheatSheetSeries/blob/05bcb397a84bc97238ed43cd5b99969f09721fb8/cheatsheets/Password_Storage_Cheat_Sheet.md"
+licence = "CC BY-SA 4.0"
+sha256 = "3bdf9698159a943a45365479888b71928004c2f5b8737572cba6702594096fc8"
+
+[[document]]
+file = "owasp/REST_Security_Cheat_Sheet.md"
+title = "OWASP Cheat Sheet: REST Security"
+url = "https://cheatsheetseries.owasp.org/cheatsheets/REST_Security_Cheat_Sheet.html"
+copied_from = "https://github.com/OWASP/CheatSheetSeries/blob/05bcb397a84bc97238ed43cd5b99969f09721fb8/cheatsheets/REST_Security_Cheat_Sheet.md"
+licence = "CC BY-SA 4.0"
+sha256 = "ee8e60bf3168437511cd484385001b7a58d3149c44156736c8ebb8a920b8c742"
+
+[[document]]
+file = "owasp/SQL_Injection_Prevention_Cheat_Sheet.md"
+title = "OWASP Cheat Sheet: SQL Injection Prevention"
+url = "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html"
+copied_from = "https://github.com/OWASP/CheatSheetSeries/blob/05bcb397a84bc97238ed43cd5b99969f09721fb8/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.md"
+licence = "CC BY-SA 4.0"
+sha256 = "6c377eef95804d03ed29c27b8002a1d714ced833dfc651e1ee69ccf4abdadd6b"
+
+[[document]]
+file = "owasp/Secrets_Management_Cheat_Sheet.md"
+title = "OWASP Cheat Sheet: Secrets Management"
+url = "https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html"
+copied_from = "https://github.com/OWASP/CheatSheetSeries/blob/05bcb397a84bc97238ed43cd5b99969f09721fb8/cheatsheets/Secrets_Management_Cheat_Sheet.md"
+licence = "CC BY-SA 4.0"
+sha256 = "37f30e586cb31d061c414ad8213694a6a392659a34b0aeb7168ba0ed714ed072"
+
+[[document]]
+file = "owasp/Session_Management_Cheat_Sheet.md"
+title = "OWASP Cheat Sheet: Session Management"
+url = "https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html"
+copied_from = "https://github.com/OWASP/CheatSheetSeries/blob/05bcb397a84bc97238ed43cd5b99969f09721fb8/cheatsheets/Session_Management_Cheat_Sheet.md"
+licence = "CC BY-SA 4.0"
+sha256 = "1018bc5674515576c302f9576da3e9e65e0cc8c22ead94853bb05b2b642a1831"
+
+[[document]]
+file = "semver/semver.md"
+title = "Semantic Versioning 2.0.0"
+url = "https://semver.org/"
+copied_from = "https://github.com/semver/semver/blob/f99d5485190a47c0863949e7da810a5553e0ed4d/semver.md"
+licence = "CC BY 3.0"
+sha256 = "33ebae1a97845991d0b916f3295a88b499e2ec71a6c1fe84c12429077b19ce08"
+
+[[document]]
+file = "pep/pep-0008.html"
+title = "PEP 8: Style Guide for Python Code"
+url = "https://peps.python.org/pep-0008/"
+copied_from = "https://peps.python.org/pep-0008/"
+licence = "Public domain"
+sha256 = "9f4e669bee0fab4b1b0e60321b9ca8822b2f1e61a6ebe0243760294eaba0248e"
+
+[[document]]
+file = "pep/pep-0257.html"
+title = "PEP 257: Docstring Conventions"
+url = "https://peps.python.org/pep-0257/"
+copied_from = "https://peps.python.org/pep-0257/"
+licence = "Public domain"
+sha256 = "b02b8fc15267b732b27311feba6951f7435195451aabcbd479684b94e5f6f855"
+
+[[document]]
+file = "pep/pep-0440.html"
+title = "PEP 440: Version Identification and Dependency Specification"
+url = "https://peps.python.org/pep-0440/"
+copied_from = "https://peps.python.org/pep-0440/"
+licence = "Public domain"
+sha256 = "2868757b7ed1b125ecfee4a7c6169df3736c42cc68dd1b7c8c3d81c6f22455de"
+
+[[document]]
+file = "pep/pep-0668.html"
+title = "PEP 668: Marking Python base environments as externally managed"
+url = "https://peps.python.org/pep-0668/"
+copied_from = "https://peps.python.org/pep-0668/"
+licence = "Public domain or CC0 1.0"
+sha256 = "852c19907139671f2f0f770e8593489c054a3e6ac60e58d0f555a5d38f7b0107"
+
+[[document]]
+file = "scrum/2020-Scrum-Guide-US.pdf"
+title = "The Scrum Guide (2020)"
+url = "https://scrumguides.org/"
+copied_from = "https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-US.pdf"
+licence = "CC BY-SA 4.0"
+sha256 = "ed83eb2378459c9e5da5e695844a24c3770fba33687cafaf0a0683ad5070b3ec"
